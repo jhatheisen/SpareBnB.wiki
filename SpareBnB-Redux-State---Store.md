@@ -1,7 +1,7 @@
 ## SpareBnB Store Shape:
 
 ```js
-store = {
+store/state = {
   session : {
     user: {
       userData
