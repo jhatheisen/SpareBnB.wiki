@@ -1,7 +1,7 @@
 # Features
 ## Login/Signup
-* Able to login and signup in order to access site features
-* Able to logout of account
+* Login and signup from profile dropdown in order to access site features
+* Logout of account from profile dropdown
 ## Spots 
 ### Full CRUD for Spots
 * Creating your own spot with information about spot, including a preview image
